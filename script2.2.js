@@ -4175,6 +4175,30 @@ const data = [
     "PACK_SIZE": "1",
     "QTY": ""
   },
+  {
+    "ITEM_SER": "18255",
+    "ITEM_ID": "6505-99-06-00604",
+    "DRUG_NAME": "HIB+DTAP+IPV+HEP B Vaccine One Dose-Hexa",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18256",
+    "ITEM_ID": "6505-99-06-03321",
+    "DRUG_NAME": "DTAP+IPV Vaccine One Dose",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18258",
+    "ITEM_ID": "6505-99-02-88881",
+    "DRUG_NAME": "Smoflipid Emulsion 20% 100ml Infusion",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "10",
+    "QTY": ""
+  }
 ];
 // Function to render rows
 function renderRows(filteredData) {
