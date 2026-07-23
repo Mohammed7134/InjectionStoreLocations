@@ -4198,6 +4198,30 @@ const data = [
     "ITEM_PHYSICAL_LOCATION": "",
     "PACK_SIZE": "10",
     "QTY": ""
+  },
+  {
+    "ITEM_SER": "5380",
+    "ITEM_ID": "6505-99-06-00101",
+    "DRUG_NAME": "Rotavirus Vaccine",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18259",
+    "ITEM_ID": "6505-99-06-01781",
+    "DRUG_NAME": "Yellow Fever Vaccine",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18260",
+    "ITEM_ID": "6505-99-06-03311",
+    "DRUG_NAME": "Pneumococcal Conjugate Vaccine (PCV20)",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "10",
+    "QTY": ""
   }
 ];
 // Function to render rows
