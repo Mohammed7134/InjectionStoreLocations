@@ -4208,7 +4208,7 @@ const data = [
     "QTY": ""
   },
   {
-    "ITEM_SER": "18259",
+    "ITEM_SER": "18263",
     "ITEM_ID": "6505-99-06-01781",
     "DRUG_NAME": "Yellow Fever Vaccine",
     "ITEM_PHYSICAL_LOCATION": "",
@@ -4216,13 +4216,30 @@ const data = [
     "QTY": ""
   },
   {
-    "ITEM_SER": "18260",
+    "ITEM_SER": "5834",
     "ITEM_ID": "6505-99-06-03311",
     "DRUG_NAME": "Pneumococcal Conjugate Vaccine (PCV20)",
     "ITEM_PHYSICAL_LOCATION": "",
     "PACK_SIZE": "10",
     "QTY": ""
+  },
+  {
+    "ITEM_SER": "18264",
+    "ITEM_ID": "6505-99-02-14982",
+    "DRUG_NAME": "Hyaluronate 60mg/3ml (Synoz One) Prefilled Syring",
+    "ITEM_PHYSICAL_LOCATION": "Cupboard 2 Shelf C",
+    "PACK_SIZE": "1",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18265",
+    "ITEM_ID": "6505-99-02-01511",
+    "DRUG_NAME": "Pegcetacoplan 1080mg/10ml (Aspaveli) Vial",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
   }
+
 ];
 // Function to render rows
 function renderRows(filteredData) {
