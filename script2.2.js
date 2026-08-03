@@ -1900,7 +1900,7 @@ const data = [
   {
     "ITEM_SER": "17507",
     "ITEM_ID": "6505-99-02-66671",
-    "DRUG_NAME": "Idusulfase Enzyme 6mg/ml (Elaprase) Vial",
+    "DRUG_NAME": "Idusulfase Enzyme 6mg/3ml (Elaprase) Vial",
     "ITEM_PHYSICAL_LOCATION": "",
     "PACK_SIZE": "1",
     "QTY": ""
