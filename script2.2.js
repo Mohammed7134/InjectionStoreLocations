@@ -4238,8 +4238,23 @@ const data = [
     "ITEM_PHYSICAL_LOCATION": "",
     "PACK_SIZE": "1",
     "QTY": ""
+  },
+  {
+    "ITEM_SER": "5843",
+    "ITEM_ID": "6505-99-06-01771",
+    "DRUG_NAME": "Typhoid Vaccine One Dose",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18266",
+    "ITEM_ID": "6505-99-02-99031",
+    "DRUG_NAME": "Pegvaliase Enzyme 10mg (Playnziq) Syringe",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
   }
-
 ];
 // Function to render rows
 function renderRows(filteredData) {
