@@ -4254,7 +4254,23 @@ const data = [
     "ITEM_PHYSICAL_LOCATION": "",
     "PACK_SIZE": "1",
     "QTY": ""
-  }
+  },
+  {
+    "ITEM_SER": "18268",
+    "ITEM_ID": "6505-99-02-00691",
+    "DRUG_NAME": "Ocrelizumab 920mg/23ml (Ocrevus) Vial",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18279",
+    "ITEM_ID": "6505-99-02-05012",
+    "DRUG_NAME": "metoPROLOL 5mg/5ml (Betaloc) Ampoule",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "5",
+    "QTY": ""
+  },
 ];
 // Function to render rows
 function renderRows(filteredData) {
