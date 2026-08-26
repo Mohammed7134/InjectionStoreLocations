@@ -4267,7 +4267,7 @@ const data = [
     "ITEM_SER": "18279",
     "ITEM_ID": "6505-99-02-05012",
     "DRUG_NAME": "metoPROLOL 5mg/5ml (Betaloc) Ampoule",
-    "ITEM_PHYSICAL_LOCATION": "",
+    "ITEM_PHYSICAL_LOCATION": "Column 12 Shelf A",
     "PACK_SIZE": "5",
     "QTY": ""
   },
