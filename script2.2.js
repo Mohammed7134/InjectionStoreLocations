@@ -4271,6 +4271,110 @@ const data = [
     "PACK_SIZE": "5",
     "QTY": ""
   },
+  {
+    "ITEM_SER": "18282",
+    "ITEM_ID": "6505-99-02-01131",
+    "DRUG_NAME": "Hyqvia 30g/300ml Vial",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18284",
+    "ITEM_ID": "6505-99-02-00681",
+    "DRUG_NAME": "Diphtheria Tetanus (DT) Adult 10 Dose Vaccine",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18286",
+    "ITEM_ID": "6505-99-02-99401",
+    "DRUG_NAME": "Pegvaliase Enzyme 20mg (Palynziq) Syring",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18287",
+    "ITEM_ID": "6505-99-02-01341",
+    "DRUG_NAME": "Icatibant 30mg (Firazyr) Prefilled Syringe",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18289",
+    "ITEM_ID": "6505-99-06-03332",
+    "DRUG_NAME": "Tetanus Diphtheria Acullar Pertussis (Tdap) Vaccine",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "8",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18296",
+    "ITEM_ID": "6505-99-02-45602",
+    "DRUG_NAME": "Numeta G13E 300ml Lipid Emulsion",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "10",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18297",
+    "ITEM_ID": "6505-99-02-01232",
+    "DRUG_NAME": "Numeta G16E 500ml Lipid Emulsion",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "6",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18298",
+    "ITEM_ID": "6505-99-06-15001",
+    "DRUG_NAME": "M.M.R.V Vaccine (Proquad) One Dose",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18301",
+    "ITEM_ID": "6505-99-02-09553",
+    "DRUG_NAME": "Potassium Chloride 15% 10mEq/5ml Ampoule",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "50",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18302",
+    "ITEM_ID": "6505-99-02-00581",
+    "DRUG_NAME": "Periolimel N4E Emulsion For Infusion 1500ml",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "4",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18308",
+    "ITEM_ID": "6505-99-02-05641",
+    "DRUG_NAME": "Menotropin (FSH/LH) 600IU (Menopur) Injection",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18309",
+    "ITEM_ID": "6505-99-02-01411",
+    "DRUG_NAME": "Choriogonadotropin alfa 250mcg/0.5ml (Ovitrelle) Prefilled Syring",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
+  },
+  {
+    "ITEM_SER": "18310",
+    "ITEM_ID": "6505-99-02-05751",
+    "DRUG_NAME": "Corifollitropin alfa 150mcg (Elonva) Prefilled Syring",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
+  }
 ];
 // Function to render rows
 function renderRows(filteredData) {
