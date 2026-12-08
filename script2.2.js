@@ -3955,7 +3955,7 @@ const data = [
   },
   {
     "ITEM_SER": "18118",
-    "ITEM_ID": "6505-99-02-12342",
+    "ITEM_ID": "6505-99-02-12341",
     "DRUG_NAME": "Hyaluronate 120mg/50ml (HyaCYST) Prefilled Syring",
     "ITEM_PHYSICAL_LOCATION": "Cupboard 2 Shelf B",
     "PACK_SIZE": "1",
