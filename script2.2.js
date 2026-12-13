@@ -4382,6 +4382,14 @@ const data = [
     "ITEM_PHYSICAL_LOCATION": "",
     "PACK_SIZE": "50",
     "QTY": ""
+  },
+  {
+    "ITEM_SER": "18317",
+    "ITEM_ID": "6505-99-02-06591",
+    "DRUG_NAME": "IMMUNOglobulin 5g/50ml (Gamunex) Infusion",
+    "ITEM_PHYSICAL_LOCATION": "",
+    "PACK_SIZE": "1",
+    "QTY": ""
   }
 ];
 // Function to render rows
