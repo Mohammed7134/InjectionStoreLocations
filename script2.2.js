@@ -4390,6 +4390,14 @@ const data = [
     "ITEM_PHYSICAL_LOCATION": "",
     "PACK_SIZE": "1",
     "QTY": ""
+  },
+  {
+    "ITEM_SER": "18333",
+    "ITEM_ID": "6505-99-03-15011",
+    "DRUG_NAME": "Obinutuzumab 1g/40ml (Gazyvaro) Vial",
+    "ITEM_PHYSICAL_LOCATION": "Frige 5 Shelf ",
+    "PACK_SIZE": "1",
+    "QTY": ""
   }
 ];
 // Function to render rows
